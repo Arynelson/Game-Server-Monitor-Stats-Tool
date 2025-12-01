@@ -1,0 +1,99 @@
+2025-01-15 14:23:01 [INFO] Server started on port 13000
+2025-01-15 14:23:05 [INFO] Database connection established
+2025-01-15 14:23:10 [INFO] Player [DragonSlayer99] logged in from 192.168.1.105
+2025-01-15 14:23:45 [INFO] Player [ShadowHunter] logged in from 192.168.1.112
+2025-01-15 14:24:12 [INFO] Player [IceQueen] logged in from 192.168.1.098
+2025-01-15 14:24:30 [INFO] [DragonSlayer99] reached level 15
+2025-01-15 14:25:03 [INFO] Player [WarriorKing] logged in from 192.168.1.143
+2025-01-15 14:25:45 [INFO] [DragonSlayer99] killed [GiantSpider]
+2025-01-15 14:26:10 [INFO] [ShadowHunter] killed [OrcWarrior]
+2025-01-15 14:26:33 [WARNING] High latency detected: 250ms
+2025-01-15 14:27:01 [INFO] [IceQueen] killed [WildWolf]
+2025-01-15 14:27:18 [INFO] Player [NightBlade] logged in from 192.168.1.089
+2025-01-15 14:27:45 [INFO] [WarriorKing] killed [SkeletonArcher]
+2025-01-15 14:28:12 [INFO] [DragonSlayer99] killed [DarkAssassin]
+2025-01-15 14:28:30 [INFO] [NightBlade] reached level 12
+2025-01-15 14:29:05 [INFO] [ShadowHunter] killed [IceYeti]
+2025-01-15 14:29:22 [INFO] [IceQueen] killed [FireDragon]
+2025-01-15 14:29:40 [INFO] [IceQueen] reached level 23
+2025-01-15 14:30:15 [INFO] Player [MysticMage] logged in from 192.168.1.167
+2025-01-15 14:30:33 [INFO] [WarriorKing] killed [DragonSlayer99]
+2025-01-15 14:31:01 [WARNING] Player timeout: checking connection
+2025-01-15 14:31:18 [INFO] [DragonSlayer99] logged in from 192.168.1.105
+2025-01-15 14:31:45 [INFO] [MysticMage] killed [OrcWarrior]
+2025-01-15 14:32:12 [INFO] [NightBlade] killed [ShadowHunter]
+2025-01-15 14:32:30 [INFO] [DragonSlayer99] killed [WildWolf]
+2025-01-15 14:33:05 [INFO] [IceQueen] killed [GiantSpider]
+2025-01-15 14:33:20 [ERROR] Failed to load item data for ID: 50234
+2025-01-15 14:33:45 [INFO] [WarriorKing] reached level 18
+2025-01-15 14:34:10 [INFO] [MysticMage] killed [SkeletonArcher]
+2025-01-15 14:34:33 [INFO] Player [BladeMaster] logged in from 192.168.1.201
+2025-01-15 14:35:01 [INFO] [NightBlade] killed [IceYeti]
+2025-01-15 14:35:18 [INFO] [ShadowHunter] logged in from 192.168.1.112
+2025-01-15 14:35:40 [INFO] [BladeMaster] killed [DarkAssassin]
+2025-01-15 14:36:05 [INFO] [DragonSlayer99] killed [FireDragon]
+2025-01-15 14:36:22 [INFO] [DragonSlayer99] reached level 16
+2025-01-15 14:36:50 [INFO] [IceQueen] killed [OrcWarrior]
+2025-01-15 14:37:15 [INFO] [ShadowHunter] killed [WildWolf]
+2025-01-15 14:37:33 [INFO] [MysticMage] reached level 20
+2025-01-15 14:38:01 [INFO] [WarriorKing] killed [NightBlade]
+2025-01-15 14:38:18 [WARNING] Memory usage above 80%
+2025-01-15 14:38:45 [INFO] [BladeMaster] killed [GiantSpider]
+2025-01-15 14:39:10 [INFO] [DragonSlayer99] killed [SkeletonArcher]
+2025-01-15 14:39:33 [INFO] Player [StormCaller] logged in from 192.168.1.178
+2025-01-15 14:40:01 [INFO] [IceQueen] killed [IceYeti]
+2025-01-15 14:40:18 [INFO] [StormCaller] killed [DarkAssassin]
+2025-01-15 14:40:45 [INFO] [MysticMage] killed [FireDragon]
+2025-01-15 14:41:10 [INFO] [NightBlade] logged in from 192.168.1.089
+2025-01-15 14:41:33 [INFO] [ShadowHunter] killed [OrcWarrior]
+2025-01-15 14:42:01 [INFO] [BladeMaster] reached level 25
+2025-01-15 14:42:18 [INFO] [WarriorKing] killed [WildWolf]
+2025-01-15 14:42:45 [INFO] [DragonSlayer99] killed [GiantSpider]
+2025-01-15 14:43:10 [INFO] [StormCaller] killed [SkeletonArcher]
+2025-01-15 14:43:33 [ERROR] Database query timeout after 30s
+2025-01-15 14:43:50 [INFO] [IceQueen] killed [NightBlade]
+2025-01-15 14:44:15 [INFO] [MysticMage] killed [IceYeti]
+2025-01-15 14:44:40 [INFO] [BladeMaster] killed [DarkAssassin]
+2025-01-15 14:45:01 [INFO] [ShadowHunter] reached level 19
+2025-01-15 14:45:23 [INFO] [WarriorKing] killed [FireDragon]
+2025-01-15 14:45:50 [INFO] [DragonSlayer99] killed [OrcWarrior]
+2025-01-15 14:46:18 [INFO] [StormCaller] killed [WildWolf]
+2025-01-15 14:46:45 [INFO] [NightBlade] logged in from 192.168.1.089
+2025-01-15 14:47:10 [INFO] [IceQueen] killed [GiantSpider]
+2025-01-15 14:47:33 [WARNING] Connection pool near capacity: 95/100
+2025-01-15 14:48:01 [INFO] [BladeMaster] killed [SkeletonArcher]
+2025-01-15 14:48:18 [INFO] [MysticMage] killed [IceYeti]
+2025-01-15 14:48:45 [INFO] [ShadowHunter] killed [DarkAssassin]
+2025-01-15 14:49:10 [INFO] [WarriorKing] killed [MysticMage]
+2025-01-15 14:49:33 [INFO] [DragonSlayer99] killed [FireDragon]
+2025-01-15 14:50:01 [INFO] [DragonSlayer99] reached level 17
+2025-01-15 14:50:18 [INFO] [StormCaller] reached level 14
+2025-01-15 14:50:45 [INFO] [NightBlade] killed [OrcWarrior]
+2025-01-15 14:51:10 [INFO] [IceQueen] killed [WildWolf]
+2025-01-15 14:51:33 [INFO] [BladeMaster] killed [GiantSpider]
+2025-01-15 14:52:01 [INFO] [MysticMage] logged in from 192.168.1.167
+2025-01-15 14:52:18 [INFO] [ShadowHunter] killed [SkeletonArcher]
+2025-01-15 14:52:45 [INFO] [WarriorKing] killed [IceYeti]
+2025-01-15 14:53:10 [INFO] [DragonSlayer99] killed [DarkAssassin]
+2025-01-15 14:53:33 [INFO] [StormCaller] killed [FireDragon]
+2025-01-15 14:54:01 [INFO] [NightBlade] killed [OrcWarrior]
+2025-01-15 14:54:18 [INFO] [IceQueen] reached level 24
+2025-01-15 14:54:45 [INFO] [BladeMaster] killed [WildWolf]
+2025-01-15 14:55:10 [INFO] [MysticMage] killed [GiantSpider]
+2025-01-15 14:55:33 [ERROR] Item duplication detected, rolling back transaction
+2025-01-15 14:56:01 [INFO] [ShadowHunter] killed [SkeletonArcher]
+2025-01-15 14:56:18 [INFO] [WarriorKing] killed [IceYeti]
+2025-01-15 14:56:45 [INFO] [DragonSlayer99] killed [StormCaller]
+2025-01-15 14:57:10 [INFO] [NightBlade] killed [DarkAssassin]
+2025-01-15 14:57:33 [INFO] [IceQueen] killed [FireDragon]
+2025-01-15 14:58:01 [INFO] [BladeMaster] killed [OrcWarrior]
+2025-01-15 14:58:18 [INFO] [MysticMage] killed [WildWolf]
+2025-01-15 14:58:45 [INFO] [ShadowHunter] killed [GiantSpider]
+2025-01-15 14:59:10 [INFO] [WarriorKing] reached level 19
+2025-01-15 14:59:33 [INFO] [DragonSlayer99] killed [SkeletonArcher]
+2025-01-15 15:00:01 [INFO] [StormCaller] logged in from 192.168.1.178
+2025-01-15 15:00:18 [INFO] [NightBlade] killed [IceYeti]
+2025-01-15 15:00:45 [INFO] [IceQueen] killed [DarkAssassin]
+2025-01-15 15:01:10 [INFO] [BladeMaster] killed [FireDragon]
+2025-01-15 15:01:33 [INFO] [BladeMaster] reached level 26
+2025-01-15 15:02:01 [INFO] Server stats: 9 active players, uptime: 39 minutes
